@@ -1,5 +1,5 @@
 #  Hello, I'm Dipen Gaihre
-###  2nd Year ICT & Robotics Student @ HAMK University, Finland 🇫🇮
+###  3rd Year ICT & Robotics Student @ HAMK University, Finland 🇫🇮
 ###  Diploma in Information Technology (Completed)
 I am a technical problem-solver specializing in the intersection of **Hardware, Networking, and AI**. With a solid foundation from my IT Diploma, I am currently mastering the deployment of intelligent autonomous systems in industrial environments.
 
